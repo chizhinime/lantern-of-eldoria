@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#172b2a"><meta name="description" content="Explore an enchanted forest, help its keeper, and restore the village lantern in this original 2D story adventure.">
+<title>The Lantern of Eldoria — A Tiny Story Adventure</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="shell">
+  <header class="topbar"><div class="brand"><span class="brand-mark">✦</span><span>STORYBOOK WORLDS <small>AN INTERACTIVE TALE</small></span></div><div class="top-actions"><button id="soundBtn" class="icon-btn" aria-label="Toggle sound" title="Toggle sound">♫ Sound on</button><button id="pauseBtn" class="icon-btn" aria-label="Pause game">Ⅱ Pause</button></div></header>
+  <section class="game-frame" aria-label="The Lantern of Eldoria game">
+    <canvas id="game" width="960" height="540" aria-label="Game world. Move with arrow keys or A and D. Press E to interact."></canvas>
+    <div class="hud"><div class="quest-card"><span class="eyebrow">YOUR QUEST</span><strong id="questText">Find the three light fragments</strong><span id="questSub">The forest is waiting for you.</span></div><div class="fragment-card"><span>✧</span><strong id="fragmentCount">0 / 3</strong><small>LIGHT FRAGMENTS</small></div></div>
+    <div id="prompt" class="prompt" hidden>Press <kbd>E</kbd> to interact</div>
+    <div id="dialogue" class="dialogue" hidden><div class="speaker" id="speaker">MIRA · FOREST KEEPER</div><p id="dialogueText"></p><div id="choices" class="choices"></div></div>
+    <div id="overlay" class="overlay"><div class="story-panel"><div class="sun-glyph">✧</div><p class="eyebrow">A LITTLE ADVENTURE</p><h1>The Lantern<br><em>of Eldoria</em></h1><p class="intro">When the village light faded, the forest forgot how to shine. Find the lost fragments and bring the magic home.</p><button id="startBtn" class="primary-btn">Begin your journey <span>→</span></button><p class="controls-note">MOVE <b>← →</b> or <b>A D</b> &nbsp; · &nbsp; INTERACT <b>E</b></p></div></div>
+    <div id="pauseLayer" class="overlay secondary" hidden><div class="story-panel compact"><p class="eyebrow">TAKE A BREATH</p><h2>Journey paused</h2><button id="resumeBtn" class="primary-btn">Continue <span>→</span></button></div></div>
+    <div id="winLayer" class="overlay secondary" hidden><div class="story-panel compact"><div class="sun-glyph">✧</div><p class="eyebrow">THE FOREST REMEMBERS</p><h2>You brought the light home!</h2><p class="intro">The village lantern shines again. And somewhere beyond the trees, another story is beginning…</p><button id="restartBtn" class="primary-btn">Play again <span>↻</span></button></div></div>
+    <div class="touch-controls"><button id="leftBtn" aria-label="Move left">←</button><button id="rightBtn" aria-label="Move right">→</button><button id="interactBtn" aria-label="Interact">E</button></div>
+  </section>
+  <footer class="footer"><span>✦ An original story adventure</span><span>Explore gently. Listen closely. Follow the light.</span></footer>
+</main>
+<script src="game.js"></script>
+</body></html>
